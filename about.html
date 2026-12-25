@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ======================================================================
+       BCSL504 Web Technology Lab - Assignment 1
+       Page 2: About Me & Bio-data (about.html)
+       Student: Keerthana H S (4PM24CS065)
+       ====================================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Me, Career Objective, Areas of Interest, Strengths, Hobbies, and Bio-data of Keerthana H S.">
+  <title>About Me &amp; Bio-data | Keerthana H S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ======================== NAVIGATION BAR ======================== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Keerthana H S Home">
+        <span class="brand-mark">KH</span>
+        <span>Keerthana H S</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link active">About Me</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to dark mode" title="Toggle theme"></button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== PAGE HERO ======================== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>About Me</span>
+        </div>
+        <h1>About Me &amp; <span class="text-gradient">Bio-data</span></h1>
+        <p>Personal introduction, career objective, strengths, hobbies, and complete bio-data details.</p>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT & BIO-DATA LAYOUT ======================== -->
+    <section class="section">
+      <div class="container about-layout">
+        <!-- Sidebar Profile Summary Card -->
+        <aside class="card profile-card no-hover reveal">
+          <div class="profile-card-img">
+            <img src="assets/profile.jpg" alt="Profile photograph of Keerthana H S">
+          </div>
+          <h2>Keerthana H S</h2>
+          <p class="subtitle">Computer Science and Engineering Student</p>
+
+          <div class="tag-list" style="justify-content: center; margin-top: 0;">
+            <span class="tag tag-primary">5th Semester</span>
+            <span class="tag tag-accent">B.E. CSE</span>
+          </div>
+
+          <div class="profile-mini-info">
+            <div><span>USN</span><strong>4PM24CS065</strong></div>
+            <div><span>College</span><strong>PESITM, Shivamogga</strong></div>
+            <div><span>University</span><strong>VTU</strong></div>
+            <div><span>Location</span><strong>Shivamogga, India</strong></div>
+          </div>
+
+          <div class="mt-3" style="display: grid; gap: 10px;">
+            <a href="assets/Keerthana_H_S_Resume.pdf" download="Keerthana_H_S_Resume.pdf" class="btn btn-primary download-resume-btn" style="width: 100%;">
+              Download Resume
+            </a>
+            <button type="button" id="printPageBtn" class="btn btn-outline" style="width: 100%;">
+              Print Bio-data
+            </button>
+          </div>
+        </aside>
+
+        <!-- Main Bio-data Content -->
+        <div style="display: grid; gap: 24px;">
+          <!-- Personal Introduction -->
+          <article class="card no-hover reveal">
+            <span class="section-badge">About Me</span>
+            <h2 class="card-title" style="font-size: 1.35rem;">Who I Am</h2>
+            <p class="card-text">
+              I am Keerthana H S, a Computer Science and Engineering student at PES Institute of
+              Technology and Management, Shivamogga, affiliated to Visvesvaraya Technological
+              University (VTU). I am interested in software development, programming, and learning
+              new technologies, and I enjoy building practical academic projects to strengthen my
+              foundational engineering skills.
+            </p>
+          </article>
+
+          <!-- Career Objective -->
+          <article class="card no-hover reveal">
+            <span class="section-badge">Career Objective</span>
+            <h2 class="card-title" style="font-size: 1.35rem;">Professional Goal</h2>
+            <p class="card-text">
+              To become a skilled software developer by continuously improving my programming
+              knowledge, problem-solving abilities and practical development skills. I aim to
+              contribute to real-world software projects and grow professionally in the IT industry.
+            </p>
+          </article>
+
+          <!-- Bio-data Table -->
+          <article class="card no-hover reveal">
+            <span class="section-badge">Personal Details</span>
+            <h2 class="card-title" style="font-size: 1.35rem;">Bio-data Summary</h2>
+            <div class="table-wrapper mt-2">
+              <table class="info-table">
+                <tbody>
+                  <tr>
+                    <th>Full Name</th>
+                    <td>Keerthana H S</td>
+                  </tr>
+                  <tr>
+                    <th>University Seat Number</th>
+                    <td>4PM24CS065</td>
+                  </tr>
+                  <tr>
+                    <th>Date of Birth</th>
+                    <td>06/12/2005</td>
+                  </tr>
+                  <tr>
+                    <th>Gender</th>
+                    <td>Female</td>
+                  </tr>
+                  <tr>
+                    <th>Nationality</th>
+                    <td>Indian</td>
+                  </tr>
+                  <tr>
+                    <th>Father's Name</th>
+                    <td>H B Suresh</td>
+                  </tr>
+                  <tr>
+                    <th>Languages Known</th>
+                    <td>English, Kannada</td>
+                  </tr>
+                  <tr>
+                    <th>Phone Number</th>
+                    <td><a href="tel:9632670809" style="color: var(--primary); font-weight: 600;">9632670809</a></td>
+                  </tr>
+                  <tr>
+                    <th>Email Address</th>
+                    <td><a href="mailto:keerthanahs9632@gmail.com" style="color: var(--primary); font-weight: 600;">keerthanahs9632@gmail.com</a></td>
+                  </tr>
+                  <tr>
+                    <th>Location</th>
+                    <td>Shivamogga, Karnataka, India</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Areas of Interest, Strengths & Hobbies -->
+          <div class="grid-2">
+            <article class="card reveal">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"></path>
+                </svg>
+              </div>
+              <h3 class="card-title">Strengths &amp; Hobbies</h3>
+              <p class="card-text"><strong>Strengths:</strong> Teamwork</p>
+              <p class="card-text mt-1"><strong>Hobbies:</strong> Reading books, Travelling</p>
+            </article>
+
+            <article class="card reveal">
+              <div class="icon-box teal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3 class="card-title">Areas of Interest</h3>
+              <div class="tag-list">
+                <span class="tag tag-primary">Software Development</span>
+                <span class="tag tag-primary">Java Programming</span>
+                <span class="tag tag-accent">Web Development</span>
+                <span class="tag tag-accent">Learning New Technologies</span>
+                <span class="tag">Problem Solving</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Declaration -->
+          <article class="card no-hover reveal">
+            <h3 class="card-title">Declaration</h3>
+            <p class="card-text">
+              I hereby declare that the information provided above is true and accurate to the best
+              of my knowledge and belief.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 20px; font-weight: 600; color: var(--text-primary);">
+              <span>Place: Shivamogga</span>
+              <span>Signature: <em>Keerthana H S</em></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand mb-2">
+            <span class="brand-mark">KH</span>
+            <span>Keerthana H S</span>
+          </div>
+          <p>
+            Computer Science and Engineering student portfolio and bio-data website built for the
+            BCSL504 Web Technology Lab assignment using HTML, CSS, JavaScript, and jQuery.
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me &amp; Bio-data</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>More Pages</h3>
+          <ul class="footer-links">
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="assets/Keerthana_H_S_Resume.pdf" download="Keerthana_H_S_Resume.pdf" class="download-resume-btn">Download Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> Keerthana H S. All rights reserved.</span>
+        <span>PESITM, Shivamogga • BCSL504 Web Technology Lab</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="assets/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

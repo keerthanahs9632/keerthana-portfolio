@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ======================================================================
+       BCSL504 Web Technology Lab - Assignment 1
+       Page 5: Projects (projects.html)
+       Student: Keerthana H S (4PM24CS065)
+       ====================================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartExit academic project by Keerthana H S with backend and MySQL development details.">
+  <title>Projects | Keerthana H S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ======================== NAVIGATION BAR ======================== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Keerthana H S Home">
+        <span class="brand-mark">KH</span>
+        <span>Keerthana H S</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Me</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to dark mode" title="Toggle theme"></button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== PAGE HERO ======================== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Projects</span>
+        </div>
+        <h1>Academic <span class="text-gradient">Projects</span></h1>
+        <p>Featured project work showcasing my role in backend and MySQL database development.</p>
+      </div>
+    </section>
+
+    <!-- ======================== PROJECT SHOWCASE ======================== -->
+    <section class="section">
+      <div class="container">
+        <article class="card project-card reveal" style="max-width: 900px; margin: 0 auto;">
+          <div class="project-banner banner-blue">
+            <div class="project-banner-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <span class="project-year">Academic Project</span>
+          </div>
+          <div class="project-body">
+            <h2 class="card-title" style="font-size: 1.45rem;">SmartExit – Secure Digital Hostel Leave and Gate Verification System</h2>
+            <p class="card-text">
+              A digital hostel leave management system that allows students to apply for leave
+              online, supports approval by the Warden and HOD, and uses QR code verification at
+              the hostel gate.
+            </p>
+            <p class="card-text mt-2">
+              <strong>My Role &amp; Contribution:</strong> Worked on backend development and MySQL database.
+            </p>
+            <div class="tag-list">
+              <span class="tag tag-primary">Java</span>
+              <span class="tag tag-primary">Spring Boot</span>
+              <span class="tag tag-accent">MySQL</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary btn-sm view-project-btn" data-project="smart-exit">
+                View Full Details
+              </button>
+              <a href="https://github.com/keerthanahs9632/SmartExit" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Detailed Feature Spotlight for SmartExit -->
+        <article class="card no-hover mt-4 reveal" style="max-width: 900px; margin-left: auto; margin-right: auto;">
+          <span class="section-badge">Project Highlights</span>
+          <h2 class="card-title" style="font-size: 1.35rem;">SmartExit – Main Features</h2>
+          <p class="card-text mb-2">
+            Designed to simplify hostel leave management with a structured, traceable digital workflow:
+          </p>
+          <div class="grid-3 mt-2">
+            <div class="tag tag-primary" style="padding: 12px 16px; border-radius: var(--radius-md); font-size: 0.9rem;">Online student leave applications</div>
+            <div class="tag tag-primary" style="padding: 12px 16px; border-radius: var(--radius-md); font-size: 0.9rem;">Warden approval</div>
+            <div class="tag tag-primary" style="padding: 12px 16px; border-radius: var(--radius-md); font-size: 0.9rem;">HOD approval workflow</div>
+            <div class="tag tag-accent" style="padding: 12px 16px; border-radius: var(--radius-md); font-size: 0.9rem;">QR code verification at gate</div>
+            <div class="tag tag-accent" style="padding: 12px 16px; border-radius: var(--radius-md); font-size: 0.9rem;">Role-based access control</div>
+            <div class="tag tag-accent" style="padding: 12px 16px; border-radius: var(--radius-md); font-size: 0.9rem;">Digital leave records</div>
+          </div>
+        </article>
+
+        <div class="text-center mt-4 reveal">
+          <a href="https://github.com/keerthanahs9632" target="_blank" rel="noopener noreferrer" class="btn btn-soft">
+            Explore More on My GitHub Profile &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== PROJECT DETAILS MODAL ======================== -->
+  <div id="detailsModal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button type="button" id="modalCloseBtn" class="modal-close" aria-label="Close modal">&times;</button>
+      <h2 id="modalTitle" class="modal-title">Project Title</h2>
+      <p id="modalSubtitle" class="modal-subtitle">Subtitle</p>
+      <p id="modalSummary" class="card-text"></p>
+      <p id="modalDuration" class="mt-2" style="font-size: 0.88rem; font-weight: 700; color: var(--text-muted);"></p>
+      <h3 class="mt-3" style="font-size: 1rem; font-weight: 700;">Role &amp; Main Features</h3>
+      <ul id="modalHighlights" class="modal-list"></ul>
+      <div id="modalTags" class="tag-list mt-3"></div>
+      <div class="mt-4" style="text-align: right;">
+        <button type="button" id="modalDoneBtn" class="btn btn-primary btn-sm">Close Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand mb-2">
+            <span class="brand-mark">KH</span>
+            <span>Keerthana H S</span>
+          </div>
+          <p>
+            Computer Science and Engineering student portfolio and bio-data website built for the
+            BCSL504 Web Technology Lab assignment using HTML, CSS, JavaScript, and jQuery.
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me &amp; Bio-data</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>More Pages</h3>
+          <ul class="footer-links">
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="assets/Keerthana_H_S_Resume.pdf" download="Keerthana_H_S_Resume.pdf" class="download-resume-btn">Download Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> Keerthana H S. All rights reserved.</span>
+        <span>PESITM, Shivamogga • BCSL504 Web Technology Lab</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="assets/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ======================================================================
+       BCSL504 Web Technology Lab - Assignment 1
+       Page 6: Certifications, Workshops & Hackathons (certifications.html)
+       Student: Keerthana H S (4PM24CS065)
+       ====================================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Workshops and hackathon participation of Keerthana H S.">
+  <title>Certifications &amp; Workshops | Keerthana H S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ======================== NAVIGATION BAR ======================== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Keerthana H S Home">
+        <span class="brand-mark">KH</span>
+        <span>Keerthana H S</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Me</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="certifications.html" class="nav-link active">Certifications</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to dark mode" title="Toggle theme"></button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== PAGE HERO ======================== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Certifications</span>
+        </div>
+        <h1>Certifications, Workshops &amp; <span class="text-gradient">Hackathons</span></h1>
+        <p>Hands-on workshops and hackathon participation supporting my software development learning.</p>
+      </div>
+    </section>
+
+    <!-- ======================== WORKSHOPS & HACKATHONS ======================== -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" data-target=".cert-filter-item" role="group" aria-label="Filter items by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="workshop">Workshops</button>
+          <button type="button" class="filter-btn" data-filter="hackathon">Hackathons</button>
+        </div>
+
+        <div class="grid-2" style="max-width: 860px; margin: 0 auto;">
+          <!-- Workshop Attended -->
+          <article class="card cert-card cert-filter-item reveal" data-category="workshop">
+            <div class="cert-top">
+              <span class="cert-issuer">Workshop Attended</span>
+              <span class="tag tag-primary">Technical</span>
+            </div>
+            <div class="cert-body">
+              <h3 class="card-title">Go (Golang) Workshop</h3>
+              <p class="card-text">
+                Participated in a technical workshop introducing Go (Golang) programming concepts
+                and fundamentals.
+              </p>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-primary btn-sm view-cert-btn" data-cert="workshop-golang">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hackathon Participation -->
+          <article class="card cert-card cert-filter-item reveal" data-category="hackathon">
+            <div class="cert-top">
+              <span class="cert-issuer">Hackathon Participation</span>
+              <span class="tag tag-accent">Event</span>
+            </div>
+            <div class="cert-body">
+              <h3 class="card-title">Hack For Hire</h3>
+              <p class="card-text">
+                Participated in the Hack For Hire hackathon, gaining hands-on exposure to teamwork
+                and practical problem solving.
+              </p>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-primary btn-sm view-cert-btn" data-cert="hackathon-hfh">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="card no-hover mt-4 reveal" style="max-width: 860px; margin-left: auto; margin-right: auto;">
+          <span class="section-badge">Certifications</span>
+          <h2 class="card-title" style="font-size: 1.25rem;">Online Certificates</h2>
+          <p class="card-text">
+            No formal certificates are currently listed. Additional course certificates and
+            credentials will be added to this section as they are completed.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== DETAILS MODAL ======================== -->
+  <div id="detailsModal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button type="button" id="modalCloseBtn" class="modal-close" aria-label="Close modal">&times;</button>
+      <h2 id="modalTitle" class="modal-title">Title</h2>
+      <p id="modalSubtitle" class="modal-subtitle">Subtitle</p>
+      <p id="modalSummary" class="card-text"></p>
+      <p id="modalDuration" class="mt-2" style="display: none;"></p>
+      <h3 class="mt-3" style="font-size: 1rem; font-weight: 700;">Summary</h3>
+      <ul id="modalHighlights" class="modal-list"></ul>
+      <div id="modalTags" class="tag-list mt-3"></div>
+      <div class="mt-4" style="text-align: right;">
+        <button type="button" id="modalDoneBtn" class="btn btn-primary btn-sm">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand mb-2">
+            <span class="brand-mark">KH</span>
+            <span>Keerthana H S</span>
+          </div>
+          <p>
+            Computer Science and Engineering student portfolio and bio-data website built for the
+            BCSL504 Web Technology Lab assignment using HTML, CSS, JavaScript, and jQuery.
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me &amp; Bio-data</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>More Pages</h3>
+          <ul class="footer-links">
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="assets/Keerthana_H_S_Resume.pdf" download="Keerthana_H_S_Resume.pdf" class="download-resume-btn">Download Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> Keerthana H S. All rights reserved.</span>
+        <span>PESITM, Shivamogga • BCSL504 Web Technology Lab</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="assets/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

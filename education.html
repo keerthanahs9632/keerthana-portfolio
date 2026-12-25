@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ======================================================================
+       BCSL504 Web Technology Lab - Assignment 1
+       Page 3: Education (education.html)
+       Student: Keerthana H S (4PM24CS065)
+       ====================================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic education records of Keerthana H S, B.E. CSE at PES Institute of Technology and Management, Shivamogga.">
+  <title>Education | Keerthana H S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ======================== NAVIGATION BAR ======================== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Keerthana H S Home">
+        <span class="brand-mark">KH</span>
+        <span>Keerthana H S</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Me</a></li>
+          <li><a href="education.html" class="nav-link active">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to dark mode" title="Toggle theme"></button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== PAGE HERO ======================== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Education</span>
+        </div>
+        <h1>Academic <span class="text-gradient">Education</span></h1>
+        <p>Academic qualifications from SSLC and PUC to Bachelor of Engineering in Computer Science and Engineering.</p>
+      </div>
+    </section>
+
+    <!-- ======================== EDUCATION TIMELINE ======================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header left reveal">
+          <span class="section-badge">Qualification Timeline</span>
+          <h2 class="section-title">Educational Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="card-title">Bachelor of Engineering (B.E.) in Computer Science and Engineering</h3>
+                  <p class="timeline-inst">PES Institute of Technology and Management, Shivamogga</p>
+                </div>
+                <span class="timeline-period">5th Semester • Pursuing</span>
+              </div>
+              <p class="card-text">
+                Affiliated to <strong>Visvesvaraya Technological University (VTU)</strong> under
+                the <strong>2022 Scheme</strong>. USN: <strong>4PM24CS065</strong>.
+              </p>
+              <div class="tag-list">
+                <span class="score-pill">1st Year: 8.95</span>
+                <span class="score-pill">2nd Year: 8.5</span>
+                <span class="tag tag-primary">USN: 4PM24CS065</span>
+                <span class="tag tag-accent">2022 Scheme</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="card-title">Pre-University Course (PUC / Class 12)</h3>
+                  <p class="timeline-inst">Anubhava Mantapa PU College, Davanagere</p>
+                </div>
+                <span class="timeline-period">2024</span>
+              </div>
+              <p class="card-text">
+                Completed Pre-University education under the <strong>Karnataka School Examination
+                and Assessment Board</strong>.
+              </p>
+              <div class="tag-list">
+                <span class="score-pill">Percentage: 90.5%</span>
+                <span class="tag tag-primary">Passing Year: 2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="card-title">SSLC / Class 10</h3>
+                  <p class="timeline-inst">Government High School, Avaragolla, Davanagere</p>
+                </div>
+                <span class="timeline-period">2022</span>
+              </div>
+              <p class="card-text">
+                Completed Secondary School Leaving Certificate under the <strong>Karnataka
+                Secondary Education Examination Board</strong>.
+              </p>
+              <div class="tag-list">
+                <span class="score-pill">Percentage: 95.84%</span>
+                <span class="tag tag-primary">Passing Year: 2022</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ACADEMIC SUMMARY & PERFORMANCE CHART ======================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="grid-2" style="align-items: start;">
+          <div class="card no-hover reveal">
+            <span class="section-badge">Performance Visual</span>
+            <h2 class="card-title" style="font-size: 1.35rem;">Academic Score Overview</h2>
+            <p class="card-text mb-3">Visual comparison of your completed SSLC, PUC, and B.E. yearly scores.</p>
+
+            <div class="gpa-chart">
+              <div class="gpa-bar-row">
+                <span class="gpa-bar-label">SSLC (2022)</span>
+                <div class="gpa-bar-track"><div class="gpa-bar-fill" data-percent="95.84"></div></div>
+                <span class="gpa-bar-value">95.84%</span>
+              </div>
+              <div class="gpa-bar-row">
+                <span class="gpa-bar-label">PUC (2024)</span>
+                <div class="gpa-bar-track"><div class="gpa-bar-fill" data-percent="90.5"></div></div>
+                <span class="gpa-bar-value">90.5%</span>
+              </div>
+              <div class="gpa-bar-row">
+                <span class="gpa-bar-label">B.E. 1st Yr</span>
+                <div class="gpa-bar-track"><div class="gpa-bar-fill" data-percent="89.5"></div></div>
+                <span class="gpa-bar-value">8.95</span>
+              </div>
+              <div class="gpa-bar-row">
+                <span class="gpa-bar-label">B.E. 2nd Yr</span>
+                <div class="gpa-bar-track"><div class="gpa-bar-fill" data-percent="85"></div></div>
+                <span class="gpa-bar-value">8.5</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card no-hover reveal">
+            <span class="section-badge">Program Details</span>
+            <h2 class="card-title" style="font-size: 1.35rem;">Current Degree Summary</h2>
+            <div class="table-wrapper mt-2">
+              <table class="info-table">
+                <tbody>
+                  <tr>
+                    <th>Degree</th>
+                    <td>Bachelor of Engineering (B.E.)</td>
+                  </tr>
+                  <tr>
+                    <th>Branch</th>
+                    <td>Computer Science and Engineering</td>
+                  </tr>
+                  <tr>
+                    <th>College</th>
+                    <td>PES Institute of Technology and Management, Shivamogga</td>
+                  </tr>
+                  <tr>
+                    <th>University</th>
+                    <td>Visvesvaraya Technological University (VTU)</td>
+                  </tr>
+                  <tr>
+                    <th>Scheme</th>
+                    <td>2022 Scheme</td>
+                  </tr>
+                  <tr>
+                    <th>Current Semester</th>
+                    <td>5th Semester</td>
+                  </tr>
+                  <tr>
+                    <th>USN</th>
+                    <td><strong>4PM24CS065</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="mt-3">
+              <button type="button" id="toggleSemesterTable" class="btn btn-soft btn-sm">
+                Hide Academic Summary Table
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collapsible Academic Breakdown Table (jQuery slideToggle) -->
+        <div id="semesterTableWrapper" class="table-wrapper mt-4 reveal">
+          <table class="info-table data-table">
+            <thead>
+              <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Board / University</th>
+                <th>Year / Level</th>
+                <th>Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>B.E. (CSE) — 2nd Year</strong></td>
+                <td>PESITM, Shivamogga</td>
+                <td>VTU (2022 Scheme)</td>
+                <td>Completed</td>
+                <td><span class="score-pill">8.5</span></td>
+              </tr>
+              <tr>
+                <td><strong>B.E. (CSE) — 1st Year</strong></td>
+                <td>PESITM, Shivamogga</td>
+                <td>VTU (2022 Scheme)</td>
+                <td>Completed</td>
+                <td><span class="score-pill">8.95</span></td>
+              </tr>
+              <tr>
+                <td><strong>PUC / Class 12</strong></td>
+                <td>Anubhava Mantapa PU College, Davanagere</td>
+                <td>Karnataka School Examination and Assessment Board</td>
+                <td>2024</td>
+                <td><span class="score-pill">90.5%</span></td>
+              </tr>
+              <tr>
+                <td><strong>SSLC / Class 10</strong></td>
+                <td>Government High School, Avaragolla, Davanagere</td>
+                <td>Karnataka Secondary Education Examination Board</td>
+                <td>2022</td>
+                <td><span class="score-pill">95.84%</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand mb-2">
+            <span class="brand-mark">KH</span>
+            <span>Keerthana H S</span>
+          </div>
+          <p>
+            Computer Science and Engineering student portfolio and bio-data website built for the
+            BCSL504 Web Technology Lab assignment using HTML, CSS, JavaScript, and jQuery.
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me &amp; Bio-data</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>More Pages</h3>
+          <ul class="footer-links">
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="assets/Keerthana_H_S_Resume.pdf" download="Keerthana_H_S_Resume.pdf" class="download-resume-btn">Download Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> Keerthana H S. All rights reserved.</span>
+        <span>PESITM, Shivamogga • BCSL504 Web Technology Lab</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="assets/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
